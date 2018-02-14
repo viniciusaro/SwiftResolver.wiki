@@ -52,7 +52,7 @@ final class GithubViewController: UIViewController {
     }
     
     private func loadData() {
-        self.githubRepository.swiftResolver()
+        self.githubRepository.repositories()
             .observeOn(MainScheduler.instance)
             .onNext { result in
                 switch result {
