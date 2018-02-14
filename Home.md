@@ -6,6 +6,8 @@ In this first step, we'll try to build some infrastructre to make an API request
 
 If you want to go straight to the container setup, go ahead to the [next page](https://github.com/viniciusaro/SwiftResolver/wiki/Project-Setup)
 
+Also you can have a look at a working example project in [here](https://github.com/viniciusaro/SwiftResolver/tree/master/tutorial/Example1)
+
 ## Basic Infrastructure
 
 Let's suppose your first view controller fetches a list of github repositories and shows them on screen.
