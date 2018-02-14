@@ -55,7 +55,7 @@ final class AppContainer {
 }
 ```
 
-And for that to work, we need to register all types that will be needed by the application.
+We also need to register all types that will be needed by the application.
 
 ```swift
 
