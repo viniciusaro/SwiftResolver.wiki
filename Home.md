@@ -37,7 +37,6 @@ This is the model we will parse from the API response.
 ```swift 
 struct GithubRepositoryInformation: Decodable {
     let name: String
-    let starsCount: Int
 }
 ```
 And finally the place where the request calls will take place. In the viewController we'll have the `githubRepository` injected via initializer as well
