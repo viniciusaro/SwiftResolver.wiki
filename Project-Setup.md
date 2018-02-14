@@ -4,7 +4,7 @@ The first thing we need to do to setup your DI container is creating a class res
 
 To design it's API, let's think how we want your AppDelegate to look like.
 
-If you have seen the [previous](https://github.com/viniciusaro/SwiftResolver/wiki) infrastructure we have build, you know that we need to start our application with a `GithubViewController`, that has two dependencies, `GithubRepository` and `AuthenticationRepository`. having that in mind, what we want to do is just `resolve` that type with one call to the container:
+If you have seen the [previous](https://github.com/viniciusaro/SwiftResolver/wiki) infrastructure we have built, you know that we need to start our application with a `GithubViewController`, that has two dependencies, `GithubRepository` and `AuthenticationRepository`. Having that in mind, what we want to do is just `resolve` that type with one call to the container:
 
 ```swift
 import UIKit
