@@ -4,7 +4,7 @@ _This wiki provides an overview of how SwiftResolver should be used in your proj
 
 In this first step, we'll try to build some infrastructre to make an API request from a view controller. This is usefull to understand why it is a good idea to have a container helping you manage your dependencies. 
 
-If you want to go straight to the container setup, go ahead to the [next page]
+If you want to go straight to the container setup, go ahead to the [next page](https://github.com/viniciusaro/SwiftResolver/wiki/Project-Setup)
 
 ## Basic Infrastructure
 
@@ -152,4 +152,4 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 }
 ```
 
-You see where that's going to, right? If you have a complex application, this dependencies can get very complicated. That's why it can be a good idea to use a DI container to help you manage those dependencies. You can see a recommended approach for that in the [next page]
+You see where that's going to, right? If you have a complex application, this dependencies can get very complicated. That's why it can be a good idea to use a DI container to help you manage those dependencies. You can see a recommended approach for that in the [next page](https://github.com/viniciusaro/SwiftResolver/wiki/Project-Setup)
