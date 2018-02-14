@@ -56,8 +56,8 @@ final class GithubViewController: UIViewController {
             .observeOn(MainScheduler.instance)
             .onNext { result in
                 switch result {
-                case .success(let value):
-                    print("\(value.name) \(value.starsCount) stars")
+                case .success(let repositories):
+                    print("repos: \(repositories)")
                 case .error(let error):
                     print(error.localizedDescription)
                 }
