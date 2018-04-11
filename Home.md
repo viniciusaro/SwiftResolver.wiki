@@ -1,6 +1,6 @@
 _This wiki provides an overview of how SwiftResolver should be used in your project, where to make the initial setup and how to do some more complex stuff, like configuring AB testing_
 
-# If you want to go straight to the container setup, go ahead to the [next page](https://github.com/viniciusaro/SwiftResolver/wiki/Project-Setup)
+If you want to go straight to the container setup, go ahead to the [next page](https://github.com/viniciusaro/SwiftResolver/wiki/Project-Setup)
 
 Also you can have a look at a working example project in [here](https://github.com/viniciusaro/SwiftResolver/tree/master/tutorial/Example1)
 
