@@ -47,7 +47,7 @@ That's the only method we need to make available to the outside world. To implem
 import SwiftResolver
 
 final class AppContainer {
-    private let container: Container
+    private let container = Container()
 
     func resolve<T>() -> T {
         return self.container.resolve()
@@ -66,7 +66,7 @@ struct AppDependencies {
 }
 
 final class AppContainer {
-    private let container: Container
+    private let container = Container()
 
     init(dependencies: AppDependencies) {
         self.registerWith(dependencies: dependencies)
